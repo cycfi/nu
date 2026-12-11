@@ -7,7 +7,7 @@
 	(title_block
 		(title "Nu Multi JST SH Output Board")
 		(date "2026-12-11")
-		(rev "v2.8")
+		(rev "v3.0")
 		(company "Document Number: 2021012")
 	)
 	(lib_symbols
@@ -401,7 +401,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_02x07_Odd_Even"
+		(symbol "Connector_Generic:Conn_02x08_Odd_Even"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -421,8 +421,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_02x07_Odd_Even"
-				(at 1.27 -10.16 0)
+			(property "Value" "Conn_02x08_Odd_Even"
+				(at 1.27 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -453,7 +453,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, double row, 02x07, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, double row, 02x08, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -486,10 +486,10 @@
 					)
 				)
 			)
-			(symbol "Conn_02x07_Odd_Even_1_1"
+			(symbol "Conn_02x08_Odd_Even_1_1"
 				(rectangle
 					(start -1.27 8.89)
-					(end 3.81 -8.89)
+					(end 3.81 -11.43)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -576,6 +576,17 @@
 					)
 				)
 				(rectangle
+					(start -1.27 -10.033)
+					(end 0 -10.287)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
 					(start 3.81 7.747)
 					(end 2.54 7.493)
 					(stroke
@@ -644,6 +655,17 @@
 				(rectangle
 					(start 3.81 -7.493)
 					(end 2.54 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -10.033)
+					(end 2.54 -10.287)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -897,6 +919,42 @@
 						)
 					)
 					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -10.16 0)
+					(length 3.81)
+					(name "Pin_15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -10.16 180)
+					(length 3.81)
+					(name "Pin_16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1206,7 +1264,7 @@
 		)
 		(uuid "b8fb1c00-fbba-42bc-bcaf-82976250e0e1")
 	)
-	(text "2x7 Female Pin Header 1mm Pitch"
+	(text "2x8 Board-to-Board Socket 0.8mm Pitch, 4.0mm"
 		(exclude_from_sim no)
 		(at 82.55 111.76 0)
 		(effects
@@ -1227,6 +1285,14 @@
 			(justify left bottom)
 		)
 		(uuid "dbb71322-b407-4ccd-8173-50905b737e10")
+	)
+	(no_connect
+		(at 95.25 106.68)
+		(uuid "ce684074-deec-4144-be47-8b94858be3bd")
+	)
+	(no_connect
+		(at 107.95 106.68)
+		(uuid "363b66e1-a2f2-473c-87c3-5d09bb857d11")
 	)
 	(no_connect
 		(at 154.94 99.06)
@@ -2327,7 +2393,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_02x07_Odd_Even")
+		(lib_id "Connector_Generic:Conn_02x08_Odd_Even")
 		(at 100.33 96.52 0)
 		(unit 1)
 		(body_style 1)
@@ -2348,7 +2414,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_02x07_Odd_Even"
+		(property "Value" "Conn_02x08_Odd_Even"
 			(at 101.6 86.4671 0)
 			(hide yes)
 			(show_name no)
@@ -2359,7 +2425,7 @@
 				)
 			)
 		)
-		(property "Footprint" "cycfi_library:pin_socket_2x7p_1.00mm_smd_vertical"
+		(property "Footprint" "cycfi_library:btb_2x8p_0.8mm_socket_4.0mm"
 			(at 100.33 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -2390,6 +2456,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC" "C55223627"
+			(at 100.33 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -2430,6 +2505,12 @@
 		)
 		(pin "8"
 			(uuid "98b80768-60c9-4a85-9c40-5757b52b7f6f")
+		)
+		(pin "15"
+			(uuid "967e4b14-216f-4825-a9c9-2c39b3edab8e")
+		)
+		(pin "16"
+			(uuid "df199ce2-8a49-4903-bab4-d50c896e3224")
 		)
 		(pin "9"
 			(uuid "e2854f85-7182-4954-8f7b-7661329e0610")
