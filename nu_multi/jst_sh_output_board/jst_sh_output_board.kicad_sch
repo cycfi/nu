@@ -2359,7 +2359,7 @@
 				)
 			)
 		)
-		(property "Footprint" "cycfi_library:pin_header_2x7p_1.00mm_smd_vertical"
+		(property "Footprint" "cycfi_library:pin_socket_2x7p_1.00mm_smd_vertical"
 			(at 100.33 96.52 0)
 			(hide yes)
 			(show_name no)

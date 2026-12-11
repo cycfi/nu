@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "8.0")
 	(general
-		(thickness 1.6)
+		(thickness 1)
 		(legacy_teardrops no)
 	)
 	(paper "A4")
@@ -30,6 +30,49 @@
 		(49 "F.Fab" user)
 	)
 	(setup
+		(stackup
+			(layer "F.SilkS"
+				(type "Top Silk Screen")
+				(color "White")
+			)
+			(layer "F.Paste"
+				(type "Top Solder Paste")
+			)
+			(layer "F.Mask"
+				(type "Top Solder Mask")
+				(color "Black")
+				(thickness 0.01)
+			)
+			(layer "F.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "dielectric 1"
+				(type "core")
+				(thickness 0.91)
+				(material "FR4")
+				(epsilon_r 4.5)
+				(loss_tangent 0.02)
+			)
+			(layer "B.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "B.Mask"
+				(type "Bottom Solder Mask")
+				(color "Black")
+				(thickness 0.01)
+			)
+			(layer "B.Paste"
+				(type "Bottom Solder Paste")
+			)
+			(layer "B.SilkS"
+				(type "Bottom Silk Screen")
+				(color "White")
+			)
+			(copper_finish "None")
+			(dielectric_constraints no)
+		)
 		(pad_to_mask_clearance 0.2)
 		(allow_soldermask_bridges_in_footprints no)
 		(pcbplotparams
@@ -85,7 +128,7 @@
 	(net 12 "CH9")
 	(net 13 "CH12")
 	(net 14 "CH11")
-	(footprint "cycfi_library:pin_header_2x7p_1.00mm_smd_vertical"
+	(footprint "cycfi_library:pin_socket_2x7p_1.00mm_smd_vertical"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-000060f42339")
 		(at 152.993612 59.063128)
@@ -874,7 +917,7 @@
 			(pintype "passive+no_connect")
 			(uuid "cfa6ca28-c26e-4222-bb2f-b5ded4bc3a2d")
 		)
-		(model "${KISYS3DMOD}/Pin_Headers.3dshapes/Pin_Header_Straight_2x07_Pitch1.00mm_SMD.wrl"
+		(model "${CYCFI_COMMON2}/step_files/2x7p_1mm_female_hdr.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1119,6 +1162,17 @@
 			(pinfunction "Pin_10")
 			(pintype "passive")
 			(uuid "74b85675-31fd-4182-b7ed-4803b50ae7fb")
+		)
+		(model "${KIPRJMOD}/../../pcb_common/step_files/nu_multi_output_2x5p_2mm_male_hdr.step"
+			(offset
+				(xyz -0.07 22.97 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 180 0 -90)
+			)
 		)
 	)
 	(footprint "cycfi_library:cycfi-logo-15mm"

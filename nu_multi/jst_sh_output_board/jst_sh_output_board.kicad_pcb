@@ -126,7 +126,7 @@
 			(outputdirectory "")
 		)
 	)
-	(footprint "cycfi_library:pin_header_2x7p_1.00mm_smd_vertical"
+	(footprint "cycfi_library:pin_socket_2x7p_1.00mm_smd_vertical"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-000060f42339")
 		(at 152.993612 59.063128)
@@ -905,7 +905,7 @@
 			(uuid "cfa6ca28-c26e-4222-bb2f-b5ded4bc3a2d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_1.00mm.3dshapes/PinHeader_2x07_P1.00mm_Vertical_SMD.step"
+		(model "${CYCFI_COMMON2}/step_files/2x7p_1mm_female_hdr.step"
 			(offset
 				(xyz 0 0 0)
 			)

@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(general
-		(thickness 1.6)
+		(thickness 0.8)
 		(legacy_teardrops no)
 	)
 	(paper "A4")
@@ -862,7 +862,7 @@
 			(uuid "a9881c4d-1698-40b0-8ef8-bcb44452f73f")
 		)
 		(embedded_fonts no)
-		(model "${KISYS3DMOD}/Pin_Headers.3dshapes/Pin_Header_Straight_2x07_Pitch1.00mm_SMD.wrl"
+		(model "${CYCFI_COMMON2}/step_files/2x7p_1mm_male_hdr.step"
 			(offset
 				(xyz 0 0 0)
 			)
