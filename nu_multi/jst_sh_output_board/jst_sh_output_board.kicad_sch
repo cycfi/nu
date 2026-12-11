@@ -5,9 +5,9 @@
 	(uuid "0f2022c2-b3bc-4523-9960-4579c3337de2")
 	(paper "A4")
 	(title_block
-		(title "Output Board")
-		(date "2026-12-08")
-		(rev "2.6")
+		(title "Nu Multi JST SH Output Board")
+		(date "2026-12-11")
+		(rev "v2.8")
 		(company "Document Number: 2021012")
 	)
 	(lib_symbols

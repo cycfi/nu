@@ -5,9 +5,9 @@
 	(uuid "9a9f2d82-f64d-4264-8bec-c182528fc4de")
 	(paper "A4")
 	(title_block
-		(title "Nu Multi JB4 Output Board")
-		(date "2025-08-23")
-		(rev "v2.54")
+		(title "Nu Multi JB4 Mounting Board")
+		(date "2026-12-11")
+		(rev "v2.8")
 		(company "Document Number: 2025007")
 	)
 	(lib_symbols

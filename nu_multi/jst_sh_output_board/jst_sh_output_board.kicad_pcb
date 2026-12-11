@@ -1740,7 +1740,7 @@
 			)
 		)
 	)
-	(gr_text "Output Board 2.6"
+	(gr_text "Output Board v2.8"
 		(at 146.8 66.7 0)
 		(layer "B.SilkS")
 		(uuid "496f1e0e-4980-4b9f-9d34-07ff9dd31088")

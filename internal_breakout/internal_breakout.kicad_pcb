@@ -10939,7 +10939,7 @@
 			(justify bottom)
 		)
 	)
-	(gr_text "Internal Breakout V2.61"
+	(gr_text "Internal Breakout v2.8"
 		(at 132.1 120.95 0)
 		(layer "F.SilkS")
 		(uuid "b60c50d1-225e-415c-8712-7acb5e3dc8ea")

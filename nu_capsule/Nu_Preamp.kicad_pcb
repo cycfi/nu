@@ -4047,7 +4047,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "NU CAPSULE \nv2.51"
+	(gr_text "NU CAPSULE \nv2.8"
 		(at 147.7 104.2 0)
 		(layer "F.SilkS")
 		(uuid "89f188c0-c0f0-4ccb-ab74-048c4591c38e")

@@ -5,9 +5,10 @@
 	(uuid "c58960d9-4cac-4036-ad2e-1aef26946dae")
 	(paper "A4")
 	(title_block
-		(title "Document Number: 2022012")
-		(date "2023-04-20")
-		(rev "2.61")
+		(title "Internal Breakout")
+		(company "Document Number: 2022012")
+		(date "2026-12-11")
+		(rev "v2.8")
 	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_01x02"

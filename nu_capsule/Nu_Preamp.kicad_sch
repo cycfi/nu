@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Nu Preamp")
-		(date "2025-03-06")
-		(rev "v2.51")
+		(date "2026-12-11")
+		(rev "v2.8")
 		(company "Document Number: 2018006")
 	)
 	(lib_symbols

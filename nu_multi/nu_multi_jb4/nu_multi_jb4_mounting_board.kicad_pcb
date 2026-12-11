@@ -4183,7 +4183,7 @@
 		(layer "Edge.Cuts")
 		(uuid "dc3a9ea9-9015-4f12-a5a8-22c1c8596ecb")
 	)
-	(gr_text "Nu Multi JB4\nv2.54"
+	(gr_text "Nu Multi JB4\nv2.8"
 		(at 142 58.62 0)
 		(layer "F.SilkS")
 		(uuid "477311b9-8f81-40c8-9c55-fd87e287247a")

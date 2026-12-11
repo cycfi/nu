@@ -2860,7 +2860,7 @@
 		(layer "Edge.Cuts")
 		(uuid "3e1ac477-97a0-4cb9-8efb-c1194515e5e6")
 	)
-	(gr_text "Nu Multi 8\nv2.54"
+	(gr_text "Nu Multi 8\nv2.8"
 		(at 180 91.1 0)
 		(layer "F.SilkS")
 		(uuid "477311b9-8f81-40c8-9c55-fd87e287247a")
